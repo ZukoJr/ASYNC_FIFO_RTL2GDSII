@@ -6,18 +6,9 @@ A 32 bit, 32 deep asynchronous FIFO written in SystemVerilog and taken through a
 
 ## 1. What is an asynchronous FIFO?
 
-A FIFO (First In, First Out) buffer returns data in the same order it was written. In an **asynchronous FIFO**, the write side and the read side run on two unrelated clocks (`wclk` and `rclk`) with no fixed phase or frequency relationship.
+- A FIFO (First In, First Out) buffer returns data in the same order it was written. In an **asynchronous FIFO**, the write side and the read side run on two unrelated clocks (`wclk` and `rclk`) with no fixed phase or frequency relationship.
 
-```
-  Write domain (wclk)                          Read domain (rclk)
- ┌──────────────────┐     ┌────────────┐     ┌──────────────────┐
- │  Producer        │ ──► │   FIFO     │ ──► │  Consumer        │
- │  w_en, wdata     │     │   memory   │     │  r_en, rdata     │
- │  wfull ◄──       │     └────────────┘     │  ──► rempty      │
- └──────────────────┘                        └──────────────────┘
-```
-
-It is the standard way to move a stream of data safely between two clock domains, for example from a sensor interface running at one rate to a processing block running at another.
+- It is the standard way to move a stream of data safely between two clock domains, for example from a sensor interface running at one rate to a processing block running at another.
 
 ## 2. How it helps with Clock Domain Crossing (CDC)
 
