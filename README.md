@@ -273,7 +273,7 @@ openroad -gui
 | Design area | 49,579 µm² at 46% utilization |
 | Total power (tt, 25 C, 1.8 V) | 15.9 mW (default activity) |
 
-=======
+
 ### Final layout
 
 ![Routed async_fifo layout](docs/layout_klayout.png)
