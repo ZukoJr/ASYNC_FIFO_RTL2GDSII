@@ -273,7 +273,6 @@ openroad -gui
 | Design area | 49,579 µm² at 46% utilization |
 | Total power (tt, 25 C, 1.8 V) | 15.9 mW (default activity) |
 
-<<<<<<< HEAD
 =======
 ### Final layout
 
@@ -285,8 +284,7 @@ openroad -gui
 
 *`async_fifo.gds` opened in the [TinyTapeout GDS viewer](https://gds-viewer.tinytapeout.com).*
 
->>>>>>> 87ceb33 (Results added)
-The pre layout violations came from the read address nets driving the memory read mux with no buffering. Instead of re synthesizing, the OpenROAD flow fixes this with `repair_design` and `repair_timing`.
+- The pre layout violations came from the read address nets driving the memory read mux with no buffering. Instead of re synthesizing, the OpenROAD flow fixes this with `repair_design` and `repair_timing`.
 
 ---
 
