@@ -1,0 +1,11 @@
+read_verilog -sv ../rtl/async_fifo.sv ../rtl/wptr_full.sv ../rtl/rptr_empty.sv ../rtl/sync_w2r.sv ../rtl/sync_r2w.sv ../rtl/fifo_mem.sv
+hierarchy -check -top async_fifo
+synth -top async_fifo -flatten
+opt_clean -purge
+dfflibmap -liberty sky130_synth.lib
+abc -liberty sky130_synth.lib -D 10000
+opt_clean -purge
+hilomap -singleton -hicell sky130_fd_sc_hd__conb_1 HI -locell sky130_fd_sc_hd__conb_1 LO
+check
+stat -liberty sky130_fd_sc_hd__tt_025C_1v80.lib
+write_verilog -noattr -noexpr async_fifo_netlist.v

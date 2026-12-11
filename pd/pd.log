@@ -1,0 +1,1887 @@
+OpenROAD 26Q2-1164-g08f67ee5ec 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ODB-0227] LEF file: /home/shishir/.volare/sky130A/libs.ref/sky130_fd_sc_hd/techlef/sky130_fd_sc_hd__nom.tlef, created 14 layers, 25 vias
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /home/shishir/.volare/sky130A/libs.ref/sky130_fd_sc_hd/lef/sky130_fd_sc_hd.lef at line 2.
+
+[INFO ODB-0227] LEF file: /home/shishir/.volare/sky130A/libs.ref/sky130_fd_sc_hd/lef/sky130_fd_sc_hd.lef, created 437 library cells
+[INFO IFP-0107] Defining die area using utilization: 40.00% and aspect ratio: 1.
+[WARNING IFP-0028] Core area lower left (10.000, 10.000) snapped to (10.120, 10.880).
+[INFO IFP-0001] Added 120 rows of 716 site unithd.
+[INFO IFP-0100] Die BBox:  (  0.000  0.000 ) ( 349.500 349.500 ) um
+[INFO IFP-0101] Core BBox: ( 10.120 10.880 ) ( 339.480 337.280 ) um
+[INFO IFP-0102] Core area:                       107503.104 um^2
+[INFO IFP-0103] Total instances area:             43427.901 um^2
+[INFO IFP-0104] Effective utilization:                0.404
+[INFO IFP-0105] Number of instances:                   3569
+[INFO TAP-0005] Inserted 1403 tapcells.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_0_0/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_0_0/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_0_1/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_0_1/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_0_2/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_0_2/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_0_3/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_0_3/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_0_4/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_0_4/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_0_5/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_0_5/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_0_6/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_0_6/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_0_7/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_0_7/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_0_8/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_0_8/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_0_9/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_0_9/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_0_10/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_0_10/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_0_11/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_0_11/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_0_12/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_0_12/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_0_13/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_0_13/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_0_14/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_0_14/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_0_15/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_0_15/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_0_16/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_0_16/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_0_17/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_0_17/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_0_18/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_0_18/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_0_19/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_0_19/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_0_20/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_0_20/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_0_21/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_0_21/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_0_22/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_0_22/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_1_23/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_1_23/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_1_24/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_1_24/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_1_25/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_1_25/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_1_26/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_1_26/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_1_27/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_1_27/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_1_28/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_1_28/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_1_29/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_1_29/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_1_30/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_1_30/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_1_31/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_1_31/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_1_32/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_1_32/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_1_33/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_1_33/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_2_34/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_2_34/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_2_35/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_2_35/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_2_36/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_2_36/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_2_37/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_2_37/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_2_38/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_2_38/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_2_39/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_2_39/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_2_40/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_2_40/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_2_41/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_2_41/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_2_42/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_2_42/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_2_43/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_2_43/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_2_44/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_2_44/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_2_45/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_2_45/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_3_46/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_3_46/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_3_47/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_3_47/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_3_48/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_3_48/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_3_49/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_3_49/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_3_50/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_3_50/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_3_51/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_3_51/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_3_52/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_3_52/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_3_53/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_3_53/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_3_54/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_3_54/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_3_55/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_3_55/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_3_56/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_3_56/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_4_57/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_4_57/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_4_58/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_4_58/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_4_59/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_4_59/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_4_60/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_4_60/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_4_61/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_4_61/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_4_62/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_4_62/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_4_63/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_4_63/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_4_64/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_4_64/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_4_65/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_4_65/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_4_66/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_4_66/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_4_67/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_4_67/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_4_68/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_4_68/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_5_69/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_5_69/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_5_70/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_5_70/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_5_71/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_5_71/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_5_72/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_5_72/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_5_73/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_5_73/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_5_74/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_5_74/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_5_75/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_5_75/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_5_76/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_5_76/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_5_77/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_5_77/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_5_78/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_5_78/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_5_79/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_5_79/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_6_80/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_6_80/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_6_81/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_6_81/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_6_82/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_6_82/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_6_83/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_6_83/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_6_84/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_6_84/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_6_85/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_6_85/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_6_86/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_6_86/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_6_87/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_6_87/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_6_88/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_6_88/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_6_89/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_6_89/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_6_90/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_6_90/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_6_91/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_6_91/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_7_92/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_7_92/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_7_93/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_7_93/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_7_94/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_7_94/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_7_95/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_7_95/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_7_96/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_7_96/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_7_97/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_7_97/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_7_98/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_7_98/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_7_99/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_7_99/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_7_100/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_7_100/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_7_101/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_7_101/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_7_102/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_7_102/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_8_103/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_8_103/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_8_104/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_8_104/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_8_105/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_8_105/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_8_106/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_8_106/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_8_107/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_8_107/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_8_108/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_8_108/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_8_109/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_8_109/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_8_110/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_8_110/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_8_111/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_8_111/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_8_112/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_8_112/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_8_113/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_8_113/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_8_114/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_8_114/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_9_115/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_9_115/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_9_116/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_9_116/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_9_117/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_9_117/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_9_118/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_9_118/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_9_119/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_9_119/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_9_120/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_9_120/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_9_121/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_9_121/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_9_122/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_9_122/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_9_123/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_9_123/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_9_124/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_9_124/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_9_125/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_9_125/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_10_126/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_10_126/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_10_127/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_10_127/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_10_128/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_10_128/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_10_129/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_10_129/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_10_130/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_10_130/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_10_131/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_10_131/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_10_132/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_10_132/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_10_133/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_10_133/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_10_134/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_10_134/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_10_135/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_10_135/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_10_136/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_10_136/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_10_137/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_10_137/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_11_138/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_11_138/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_11_139/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_11_139/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_11_140/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_11_140/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_11_141/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_11_141/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_11_142/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_11_142/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_11_143/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_11_143/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_11_144/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_11_144/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_11_145/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_11_145/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_11_146/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_11_146/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_11_147/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_11_147/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_11_148/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_11_148/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_12_149/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_12_149/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_12_150/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_12_150/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_12_151/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_12_151/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_12_152/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_12_152/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_12_153/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_12_153/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_12_154/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_12_154/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_12_155/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_12_155/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_12_156/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_12_156/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_12_157/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_12_157/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_12_158/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_12_158/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_12_159/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_12_159/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_12_160/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_12_160/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_13_161/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_13_161/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_13_162/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_13_162/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_13_163/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_13_163/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_13_164/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_13_164/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_13_165/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_13_165/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_13_166/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_13_166/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_13_167/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_13_167/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_13_168/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_13_168/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_13_169/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_13_169/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_13_170/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_13_170/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_13_171/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_13_171/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_14_172/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_14_172/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_14_173/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_14_173/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_14_174/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_14_174/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_14_175/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_14_175/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_14_176/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_14_176/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_14_177/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_14_177/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_14_178/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_14_178/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_14_179/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_14_179/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_14_180/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_14_180/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_14_181/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_14_181/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_14_182/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_14_182/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_14_183/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_14_183/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_15_184/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_15_184/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_15_185/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_15_185/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_15_186/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_15_186/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_15_187/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_15_187/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_15_188/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_15_188/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_15_189/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_15_189/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_15_190/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_15_190/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_15_191/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_15_191/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_15_192/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_15_192/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_15_193/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_15_193/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_15_194/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_15_194/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_16_195/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_16_195/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_16_196/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_16_196/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_16_197/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_16_197/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_16_198/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_16_198/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_16_199/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_16_199/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_16_200/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_16_200/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_16_201/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_16_201/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_16_202/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_16_202/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_16_203/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_16_203/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_16_204/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_16_204/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_16_205/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_16_205/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_16_206/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_16_206/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_17_207/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_17_207/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_17_208/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_17_208/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_17_209/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_17_209/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_17_210/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_17_210/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_17_211/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_17_211/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_17_212/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_17_212/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_17_213/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_17_213/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_17_214/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_17_214/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_17_215/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_17_215/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_17_216/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_17_216/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_17_217/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_17_217/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_18_218/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_18_218/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_18_219/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_18_219/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_18_220/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_18_220/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_18_221/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_18_221/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_18_222/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_18_222/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_18_223/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_18_223/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_18_224/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_18_224/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_18_225/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_18_225/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_18_226/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_18_226/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_18_227/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_18_227/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_18_228/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_18_228/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_18_229/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_18_229/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_19_230/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_19_230/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_19_231/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_19_231/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_19_232/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_19_232/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_19_233/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_19_233/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_19_234/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_19_234/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_19_235/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_19_235/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_19_236/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_19_236/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_19_237/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_19_237/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_19_238/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_19_238/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_19_239/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_19_239/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_19_240/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_19_240/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_20_241/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_20_241/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_20_242/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_20_242/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_20_243/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_20_243/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_20_244/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_20_244/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_20_245/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_20_245/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_20_246/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_20_246/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_20_247/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_20_247/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_20_248/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_20_248/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_20_249/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_20_249/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_20_250/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_20_250/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_20_251/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_20_251/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_20_252/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_20_252/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_21_253/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_21_253/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_21_254/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_21_254/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_21_255/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_21_255/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_21_256/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_21_256/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_21_257/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_21_257/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_21_258/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_21_258/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_21_259/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_21_259/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_21_260/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_21_260/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_21_261/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_21_261/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_21_262/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_21_262/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_21_263/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_21_263/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_22_264/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_22_264/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_22_265/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_22_265/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_22_266/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_22_266/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_22_267/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_22_267/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_22_268/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_22_268/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_22_269/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_22_269/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_22_270/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_22_270/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_22_271/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_22_271/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_22_272/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_22_272/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_22_273/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_22_273/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_22_274/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_22_274/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_22_275/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_22_275/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_23_276/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_23_276/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_23_277/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_23_277/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_23_278/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_23_278/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_23_279/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_23_279/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_23_280/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_23_280/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_23_281/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_23_281/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_23_282/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_23_282/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_23_283/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_23_283/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_23_284/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_23_284/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_23_285/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_23_285/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_23_286/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_23_286/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_24_287/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_24_287/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_24_288/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_24_288/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_24_289/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_24_289/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_24_290/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_24_290/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_24_291/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_24_291/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_24_292/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_24_292/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_24_293/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_24_293/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_24_294/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_24_294/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_24_295/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_24_295/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_24_296/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_24_296/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_24_297/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_24_297/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_24_298/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_24_298/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_25_299/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_25_299/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_25_300/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_25_300/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_25_301/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_25_301/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_25_302/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_25_302/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_25_303/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_25_303/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_25_304/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_25_304/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_25_305/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_25_305/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_25_306/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_25_306/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_25_307/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_25_307/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_25_308/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_25_308/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_25_309/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_25_309/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_26_310/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_26_310/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_26_311/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_26_311/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_26_312/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_26_312/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_26_313/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_26_313/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_26_314/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_26_314/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_26_315/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_26_315/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_26_316/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_26_316/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_26_317/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_26_317/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_26_318/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_26_318/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_26_319/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_26_319/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_26_320/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_26_320/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_26_321/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_26_321/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_27_322/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_27_322/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_27_323/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_27_323/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_27_324/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_27_324/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_27_325/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_27_325/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_27_326/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_27_326/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_27_327/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_27_327/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_27_328/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_27_328/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_27_329/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_27_329/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_27_330/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_27_330/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_27_331/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_27_331/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_27_332/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_27_332/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_28_333/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_28_333/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_28_334/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_28_334/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_28_335/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_28_335/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_28_336/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_28_336/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_28_337/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_28_337/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_28_338/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_28_338/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_28_339/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_28_339/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_28_340/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_28_340/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_28_341/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_28_341/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_28_342/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_28_342/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_28_343/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_28_343/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_28_344/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_28_344/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_29_345/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_29_345/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_29_346/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_29_346/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_29_347/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_29_347/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_29_348/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_29_348/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_29_349/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_29_349/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_29_350/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_29_350/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_29_351/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_29_351/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_29_352/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_29_352/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_29_353/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_29_353/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_29_354/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_29_354/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_29_355/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_29_355/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_30_356/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_30_356/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_30_357/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_30_357/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_30_358/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_30_358/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_30_359/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_30_359/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_30_360/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_30_360/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_30_361/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_30_361/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_30_362/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_30_362/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_30_363/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_30_363/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_30_364/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_30_364/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_30_365/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_30_365/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_30_366/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_30_366/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_30_367/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_30_367/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_31_368/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_31_368/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_31_369/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_31_369/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_31_370/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_31_370/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_31_371/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_31_371/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_31_372/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_31_372/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_31_373/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_31_373/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_31_374/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_31_374/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_31_375/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_31_375/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_31_376/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_31_376/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_31_377/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_31_377/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_31_378/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_31_378/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_32_379/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_32_379/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_32_380/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_32_380/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_32_381/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_32_381/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_32_382/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_32_382/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_32_383/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_32_383/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_32_384/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_32_384/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_32_385/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_32_385/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_32_386/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_32_386/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_32_387/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_32_387/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_32_388/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_32_388/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_32_389/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_32_389/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_32_390/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_32_390/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_33_391/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_33_391/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_33_392/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_33_392/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_33_393/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_33_393/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_33_394/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_33_394/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_33_395/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_33_395/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_33_396/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_33_396/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_33_397/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_33_397/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_33_398/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_33_398/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_33_399/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_33_399/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_33_400/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_33_400/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_33_401/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_33_401/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_34_402/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_34_402/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_34_403/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_34_403/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_34_404/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_34_404/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_34_405/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_34_405/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_34_406/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_34_406/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_34_407/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_34_407/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_34_408/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_34_408/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_34_409/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_34_409/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_34_410/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_34_410/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_34_411/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_34_411/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_34_412/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_34_412/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_34_413/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_34_413/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_35_414/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_35_414/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_35_415/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_35_415/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_35_416/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_35_416/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_35_417/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_35_417/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_35_418/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_35_418/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_35_419/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_35_419/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_35_420/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_35_420/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_35_421/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_35_421/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_35_422/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_35_422/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_35_423/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_35_423/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_35_424/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_35_424/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_36_425/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_36_425/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_36_426/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_36_426/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_36_427/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_36_427/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_36_428/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_36_428/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_36_429/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_36_429/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_36_430/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_36_430/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_36_431/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_36_431/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_36_432/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_36_432/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_36_433/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_36_433/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_36_434/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_36_434/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_36_435/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_36_435/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_36_436/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_36_436/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_37_437/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_37_437/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_37_438/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_37_438/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_37_439/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_37_439/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_37_440/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_37_440/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_37_441/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_37_441/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_37_442/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_37_442/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_37_443/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_37_443/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_37_444/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_37_444/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_37_445/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_37_445/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_37_446/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_37_446/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_37_447/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_37_447/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_38_448/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_38_448/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_38_449/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_38_449/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_38_450/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_38_450/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_38_451/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_38_451/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_38_452/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_38_452/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_38_453/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_38_453/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_38_454/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_38_454/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_38_455/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_38_455/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_38_456/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_38_456/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_38_457/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_38_457/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_38_458/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_38_458/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_38_459/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_38_459/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_39_460/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_39_460/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_39_461/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_39_461/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_39_462/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_39_462/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_39_463/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_39_463/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_39_464/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_39_464/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_39_465/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_39_465/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_39_466/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_39_466/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_39_467/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_39_467/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_39_468/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_39_468/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_39_469/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_39_469/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_39_470/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_39_470/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_40_471/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_40_471/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_40_472/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_40_472/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_40_473/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_40_473/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_40_474/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_40_474/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_40_475/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_40_475/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_40_476/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_40_476/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_40_477/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_40_477/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_40_478/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_40_478/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_40_479/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_40_479/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_40_480/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_40_480/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_40_481/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_40_481/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_40_482/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_40_482/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_41_483/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_41_483/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_41_484/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_41_484/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_41_485/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_41_485/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_41_486/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_41_486/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_41_487/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_41_487/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_41_488/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_41_488/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_41_489/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_41_489/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_41_490/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_41_490/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_41_491/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_41_491/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_41_492/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_41_492/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_41_493/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_41_493/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_42_494/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_42_494/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_42_495/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_42_495/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_42_496/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_42_496/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_42_497/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_42_497/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_42_498/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_42_498/VPWR is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_42_499/VGND is not connected to any net.
+[WARNING PDN-0189] Supply pin TAP_TAPCELL_ROW_42_499/VPWR is not connected to any net.
+[WARNING PDN-0189] message limit (1000) reached. This message will no longer print.
+[INFO PDN-0001] Inserting grid: grid
+[INFO GPL-0001] ---- Initialize GPL Main Data Structures
+[INFO GPL-0002] DBU: 1000
+[INFO GPL-0003] SiteSize: (  0.460  2.720 ) um
+[INFO GPL-0004] CoreBBox: ( 10.120 10.880 ) ( 339.480 337.280 ) um
+[INFO GPL-0036] Movable instances area:      43427.901 um^2
+[INFO GPL-0037] Total instances area:        45183.334 um^2
+[INFO GPL-0035] Pin density area adjust:      3350.671 um^2
+[INFO GPL-0032] ---- Initialize Region: Top-level
+[INFO GPL-0006] Number of instances:              4972
+[INFO GPL-0007] Movable instances:                3569
+[INFO GPL-0008] Fixed instances:                  1403
+[INFO GPL-0009] Dummy instances:                     0
+[INFO GPL-0010] Number of nets:                   3607
+[INFO GPL-0011] Number of pins:                  13298
+[INFO GPL-0012] Die BBox:  (  0.000  0.000 ) ( 349.500 349.500 ) um
+[INFO GPL-0013] Core BBox: ( 10.120 10.880 ) ( 339.480 337.280 ) um
+[INFO GPL-0016] Core area:                  107503.104 um^2
+[INFO GPL-0014] Region name: top-level.
+[INFO GPL-0015] Region area:                107503.104 um^2
+[INFO GPL-0017] Fixed instances area:         1755.434 um^2
+[INFO GPL-0018] Movable instances area:      46778.572 um^2
+[INFO GPL-0019] Utilization:                    44.236 %
+[INFO GPL-0020] Standard cells area:         46778.572 um^2
+[INFO GPL-0021] Large instances area:            0.000 um^2
+[INFO GPL-0005] ---- Execute Conjugate Gradient Initial Placement.
+[INFO GPL-0051] Source of initial instance position counters:
+	Odb location = 0	Core center = 3569	Region center = 0
+[INFO GPL-0033] ---- Initialize Nesterov Region: Top-level
+[INFO GPL-0023] Placement target density:       0.5000
+[INFO GPL-0024] Movable insts average area:     13.107 um^2
+[INFO GPL-0025] Ideal bin area:                 26.214 um^2
+[INFO GPL-0026] Ideal bin count:                  4101
+[INFO GPL-0027] Total bin area:             107503.104 um^2
+[INFO GPL-0028] Bin count (X, Y):          64 ,     64
+[INFO GPL-0029] Bin size (W * H):       5.146 *  5.100 um
+[INFO GPL-0030] Number of bins:                   4096
+[INFO GPL-0084] ---- Execute Nesterov Global Placement.
+[INFO GPL-0031] HPWL: Half-Perimeter Wirelength
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+        0 |   0.9984 |  7.930685e+03 |   +0.00% |  1.37e-15 |      
+       10 |   0.9975 |  5.708798e+03 |  -28.02% |  2.24e-15 |      
+       20 |   0.9974 |  5.658110e+03 |   -0.89% |  3.65e-15 |      
+       30 |   0.9974 |  5.660958e+03 |   +0.05% |  5.94e-15 |      
+       40 |   0.9974 |  5.659321e+03 |   -0.03% |  9.68e-15 |      
+       50 |   0.9974 |  5.658643e+03 |   -0.01% |  1.58e-14 |      
+       60 |   0.9974 |  5.658088e+03 |   -0.01% |  2.57e-14 |      
+       70 |   0.9974 |  5.658369e+03 |   +0.00% |  4.18e-14 |      
+       80 |   0.9974 |  5.659835e+03 |   +0.03% |  6.81e-14 |      
+       90 |   0.9974 |  5.662485e+03 |   +0.05% |  1.11e-13 |      
+      100 |   0.9974 |  5.670880e+03 |   +0.15% |  1.81e-13 |      
+      110 |   0.9972 |  5.709810e+03 |   +0.69% |  2.94e-13 |      
+      120 |   0.9961 |  5.925469e+03 |   +3.78% |  4.80e-13 |      
+      130 |   0.9929 |  6.845449e+03 |  +15.53% |  7.81e-13 |      
+      140 |   0.9884 |  8.948087e+03 |  +30.72% |  1.27e-12 |      
+      150 |   0.9822 |  1.100719e+04 |  +23.01% |  2.07e-12 |      
+      160 |   0.9744 |  1.194631e+04 |   +8.53% |  3.37e-12 |      
+      170 |   0.9682 |  1.277399e+04 |   +6.93% |  5.50e-12 |      
+      180 |   0.9566 |  1.421099e+04 |  +11.25% |  8.95e-12 |      
+      190 |   0.9380 |  1.633101e+04 |  +14.92% |  1.46e-11 |      
+      200 |   0.9165 |  1.827288e+04 |  +11.89% |  2.37e-11 |      
+      210 |   0.8907 |  2.047978e+04 |  +12.08% |  3.87e-11 |      
+      220 |   0.8586 |  2.266490e+04 |  +10.67% |  6.29e-11 |      
+      230 |   0.8300 |  2.468860e+04 |   +8.93% |  1.03e-10 |      
+      240 |   0.7824 |  2.732092e+04 |  +10.66% |  1.67e-10 |      
+      250 |   0.7450 |  2.921600e+04 |   +6.94% |  2.72e-10 |      
+      260 |   0.7007 |  3.112114e+04 |   +6.52% |  4.43e-10 |      
+      270 |   0.6576 |  3.329964e+04 |   +7.00% |  7.21e-10 |      
+      280 |   0.6191 |  3.512496e+04 |   +5.48% |  1.17e-09 |      
+      290 |   0.5757 |  3.659152e+04 |   +4.18% |  1.91e-09 |      
+      300 |   0.5270 |  3.776557e+04 |   +3.21% |  3.11e-09 |      
+      310 |   0.4822 |  3.918731e+04 |   +3.76% |  5.07e-09 |      
+      320 |   0.4396 |  4.012712e+04 |   +2.40% |  8.26e-09 |      
+      330 |   0.3962 |  4.080602e+04 |   +1.69% |  1.35e-08 |      
+      340 |   0.3565 |  4.158620e+04 |   +1.91% |  2.19e-08 |      
+      350 |   0.3217 |  4.201390e+04 |   +1.03% |  3.33e-08 |      
+      360 |   0.2916 |  4.240436e+04 |   +0.93% |  4.90e-08 |      
+      370 |   0.2626 |  4.285468e+04 |   +1.06% |  7.22e-08 |      
+      380 |   0.2339 |  4.322492e+04 |   +0.86% |  1.06e-07 |      
+      390 |   0.2042 |  4.359585e+04 |   +0.86% |  1.57e-07 |      
+      400 |   0.1777 |  4.393382e+04 |   +0.78% |  2.31e-07 |      
+      410 |   0.1547 |  4.426148e+04 |   +0.75% |  3.40e-07 |      
+      420 |   0.1303 |  4.458678e+04 |   +0.73% |  5.01e-07 |      
+      430 |   0.1109 |  4.484597e+04 |   +0.58% |  7.38e-07 |      
+      439 |   0.0990 |  4.512014e+04 |          |  1.09e-06 |      
+---------------------------------------------------------------
+[INFO GPL-1001] Global placement finished at iteration 439
+[INFO GPL-1002] Placed Cell Area            46778.5721
+[INFO GPL-1003] Available Free Area         105747.6704
+[INFO GPL-1004] Minimum Feasible Density        0.4500 (cell_area / free_area)
+[INFO GPL-1006]   Suggested Target Densities:
+[INFO GPL-1007]     - For 90% usage of free space: 0.4915
+[INFO GPL-1008]     - For 80% usage of free space: 0.5530
+[INFO GPL-1009]     - For 50% usage of free space: 0.8847
+[INFO GPL-1014] Final placement area: 46778.57 (+0.00%)
+Found 0 macro blocks.
+Using 2 tracks default min distance between IO pins.
+[INFO PPL-0001] Number of available slots 1262
+[INFO PPL-0002] Number of I/O             72
+[INFO PPL-0003] Number of I/O w/sink      72
+[INFO PPL-0004] Number of I/O w/o sink    0
+[INFO PPL-0005] Slots per section         200
+[INFO PPL-0008] Successfully assigned pins to sections.
+[INFO PPL-0012] I/O nets HPWL: 9148.21 um.
+[INFO GPL-0001] ---- Initialize GPL Main Data Structures
+[INFO GPL-0002] DBU: 1000
+[INFO GPL-0003] SiteSize: (  0.460  2.720 ) um
+[INFO GPL-0004] CoreBBox: ( 10.120 10.880 ) ( 339.480 337.280 ) um
+[INFO GPL-0036] Movable instances area:      43427.901 um^2
+[INFO GPL-0037] Total instances area:        45183.334 um^2
+[INFO GPL-0035] Pin density area adjust:      3350.671 um^2
+[INFO GPL-0032] ---- Initialize Region: Top-level
+[INFO GPL-0006] Number of instances:              4972
+[INFO GPL-0007] Movable instances:                3569
+[INFO GPL-0008] Fixed instances:                  1403
+[INFO GPL-0009] Dummy instances:                     0
+[INFO GPL-0010] Number of nets:                   3607
+[INFO GPL-0011] Number of pins:                  13370
+[INFO GPL-0012] Die BBox:  (  0.000  0.000 ) ( 349.500 349.500 ) um
+[INFO GPL-0013] Core BBox: ( 10.120 10.880 ) ( 339.480 337.280 ) um
+[INFO GPL-0016] Core area:                  107503.104 um^2
+[INFO GPL-0014] Region name: top-level.
+[INFO GPL-0015] Region area:                107503.104 um^2
+[INFO GPL-0017] Fixed instances area:         1755.434 um^2
+[INFO GPL-0018] Movable instances area:      46778.572 um^2
+[INFO GPL-0019] Utilization:                    44.236 %
+[INFO GPL-0020] Standard cells area:         46778.572 um^2
+[INFO GPL-0021] Large instances area:            0.000 um^2
+[INFO GPL-0005] ---- Execute Conjugate Gradient Initial Placement.
+[INFO GPL-0051] Source of initial instance position counters:
+	Odb location = 3569	Core center = 0	Region center = 0
+[InitialPlace]  Iter: 1 conjugate gradient residual: 0.00035581 HPWL: 76035595
+[InitialPlace]  Iter: 2 conjugate gradient residual: 0.00023429 HPWL: 58425389
+[InitialPlace]  Iter: 3 conjugate gradient residual: 0.00049797 HPWL: 56486223
+[InitialPlace]  Iter: 4 conjugate gradient residual: 0.00029894 HPWL: 55371911
+[InitialPlace]  Iter: 5 conjugate gradient residual: 0.00034998 HPWL: 54625164
+[InitialPlace]  Iter: 6 conjugate gradient residual: 0.00017019 HPWL: 54021129
+[InitialPlace]  Iter: 7 conjugate gradient residual: 0.00028231 HPWL: 53341697
+[InitialPlace]  Iter: 8 conjugate gradient residual: 0.00020585 HPWL: 53304021
+[InitialPlace]  Iter: 9 conjugate gradient residual: 0.00013861 HPWL: 52565457
+[InitialPlace]  Iter: 10 conjugate gradient residual: 0.00017191 HPWL: 52602240
+[InitialPlace]  Iter: 11 conjugate gradient residual: 0.00016901 HPWL: 51975479
+[InitialPlace]  Iter: 12 conjugate gradient residual: 0.00013647 HPWL: 52119604
+[InitialPlace]  Iter: 13 conjugate gradient residual: 0.00009881 HPWL: 51597436
+[InitialPlace]  Iter: 14 conjugate gradient residual: 0.00009637 HPWL: 51677901
+[InitialPlace]  Iter: 15 conjugate gradient residual: 0.00015965 HPWL: 51314132
+[InitialPlace]  Iter: 16 conjugate gradient residual: 0.00060501 HPWL: 51464752
+[InitialPlace]  Iter: 17 conjugate gradient residual: 0.00018083 HPWL: 51091487
+[InitialPlace]  Iter: 18 conjugate gradient residual: 0.00071462 HPWL: 51243882
+[InitialPlace]  Iter: 19 conjugate gradient residual: 0.00016428 HPWL: 50914190
+[InitialPlace]  Iter: 20 conjugate gradient residual: 0.00010642 HPWL: 51057614
+[INFO GPL-0033] ---- Initialize Nesterov Region: Top-level
+[INFO GPL-0023] Placement target density:       0.5000
+[INFO GPL-0024] Movable insts average area:     13.107 um^2
+[INFO GPL-0025] Ideal bin area:                 26.214 um^2
+[INFO GPL-0026] Ideal bin count:                  4101
+[INFO GPL-0027] Total bin area:             107503.104 um^2
+[INFO GPL-0028] Bin count (X, Y):          64 ,     64
+[INFO GPL-0029] Bin size (W * H):       5.146 *  5.100 um
+[INFO GPL-0030] Number of bins:                   4096
+[INFO GPL-0084] ---- Execute Nesterov Global Placement.
+[INFO GPL-0031] HPWL: Half-Perimeter Wirelength
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+        0 |   0.9634 |  2.620989e+04 |   +0.00% |  1.60e-15 |      
+       10 |   0.9404 |  3.143467e+04 |  +19.93% |  2.61e-15 |      
+       20 |   0.9389 |  3.116594e+04 |   -0.85% |  4.25e-15 |      
+       30 |   0.9384 |  3.177478e+04 |   +1.95% |  6.92e-15 |      
+       40 |   0.9387 |  3.188810e+04 |   +0.36% |  1.13e-14 |      
+       50 |   0.9387 |  3.189048e+04 |   +0.01% |  1.84e-14 |      
+       60 |   0.9379 |  3.177376e+04 |   -0.37% |  2.99e-14 |      
+       70 |   0.9377 |  3.169293e+04 |   -0.25% |  4.87e-14 |      
+       80 |   0.9381 |  3.168354e+04 |   -0.03% |  7.93e-14 |      
+       90 |   0.9382 |  3.172231e+04 |   +0.12% |  1.29e-13 |      
+      100 |   0.9377 |  3.175872e+04 |   +0.11% |  2.10e-13 |      
+      110 |   0.9371 |  3.176425e+04 |   +0.02% |  3.43e-13 |      
+      120 |   0.9362 |  3.175027e+04 |   -0.04% |  5.58e-13 |      
+      130 |   0.9347 |  3.175201e+04 |   +0.01% |  9.09e-13 |      
+      140 |   0.9335 |  3.180164e+04 |   +0.16% |  1.48e-12 |      
+      150 |   0.9309 |  3.191546e+04 |   +0.36% |  2.41e-12 |      
+      160 |   0.9262 |  3.209368e+04 |   +0.56% |  3.93e-12 |      
+      170 |   0.9188 |  3.237931e+04 |   +0.89% |  6.40e-12 |      
+      180 |   0.9094 |  3.281511e+04 |   +1.35% |  1.04e-11 |      
+      190 |   0.8944 |  3.344065e+04 |   +1.91% |  1.70e-11 |      
+      200 |   0.8751 |  3.422503e+04 |   +2.35% |  2.77e-11 |      
+      210 |   0.8516 |  3.516075e+04 |   +2.73% |  4.51e-11 |      
+      220 |   0.8220 |  3.623974e+04 |   +3.07% |  7.34e-11 |      
+      230 |   0.7937 |  3.725408e+04 |   +2.80% |  1.20e-10 |      
+      240 |   0.7552 |  3.818343e+04 |   +2.49% |  1.95e-10 |      
+      250 |   0.7143 |  3.888940e+04 |   +1.85% |  3.17e-10 |      
+      260 |   0.6784 |  3.963148e+04 |   +1.91% |  5.16e-10 |      
+      270 |   0.6305 |  4.061183e+04 |   +2.47% |  8.41e-10 |      
+[INFO GPL-0038] Routability snapshot saved at iter = 279
+      278 |   0.5989 |  4.145948e+04 |          |           |      
+      280 |   0.5902 |  4.168238e+04 |   +2.64% |  1.37e-09 |      
+      290 |   0.5470 |  4.271402e+04 |   +2.48% |  2.23e-09 |      
+      300 |   0.5042 |  4.372238e+04 |   +2.36% |  3.63e-09 |      
+      310 |   0.4614 |  4.467279e+04 |   +2.17% |  5.92e-09 |      
+      320 |   0.4175 |  4.522810e+04 |   +1.24% |  9.64e-09 |      
+      330 |   0.3791 |  4.579221e+04 |   +1.25% |  1.57e-08 |      
+      340 |   0.3401 |  4.630606e+04 |   +1.12% |  2.51e-08 |      
+      350 |   0.3083 |  4.662132e+04 |   +0.68% |  3.69e-08 |      
+[INFO GPL-0040] Routability iteration: 1
+[WARNING GRT-0281] Net wclk has a large fanout of 1051 terminals.
+[INFO GPL-0041] Total routing overflow: 0.0000
+[INFO GPL-0042] Number of overflowed tiles: 0 (0.00%)
+[INFO GPL-0043] Average top 0.5% routing congestion: 0.6323
+[INFO GPL-0044] Average top 1.0% routing congestion: 0.6079
+[INFO GPL-0045] Average top 2.0% routing congestion: 0.5833
+[INFO GPL-0046] Average top 5.0% routing congestion: 0.5483
+[INFO GPL-0047] Routability iteration weighted routing congestion: 0.6201
+[INFO GPL-0050] Weighted routing congestion is lower than target routing congestion(1.0100), end routability optimization.
+[INFO GPL-0090] Routability finished. Target routing congestion achieved succesfully.
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+      360 |   0.2796 |  4.695525e+04 |   +0.72% |  5.44e-08 |      
+      370 |   0.2509 |  4.730921e+04 |   +0.75% |  8.01e-08 |      
+      380 |   0.2223 |  4.766529e+04 |   +0.75% |  1.18e-07 |      
+      390 |   0.1947 |  4.797730e+04 |   +0.65% |  1.74e-07 |      
+      400 |   0.1678 |  4.824995e+04 |   +0.57% |  2.56e-07 |      
+      410 |   0.1437 |  4.856341e+04 |   +0.65% |  3.77e-07 |      
+      420 |   0.1235 |  4.887302e+04 |   +0.64% |  5.56e-07 |      
+      430 |   0.1039 |  4.914847e+04 |   +0.56% |  8.19e-07 |      
+      433 |   0.0990 |  4.921841e+04 |          |  9.56e-07 |      
+---------------------------------------------------------------
+[INFO GPL-1001] Global placement finished at iteration 433
+[INFO GPL-1017] Routability mode iteration count: 75
+[INFO GPL-1005] Routability final weighted congestion: 0.5963
+[INFO GPL-1002] Placed Cell Area            46778.5721
+[INFO GPL-1003] Available Free Area         105747.6704
+[INFO GPL-1004] Minimum Feasible Density        0.4500 (cell_area / free_area)
+[INFO GPL-1006]   Suggested Target Densities:
+[INFO GPL-1007]     - For 90% usage of free space: 0.4915
+[INFO GPL-1008]     - For 80% usage of free space: 0.5530
+[INFO GPL-1009]     - For 50% usage of free space: 0.8847
+[INFO GPL-1011] Original area (um^2): 46778.57
+[INFO GPL-1012] Total routability artificial inflation: 0.00 (+0.00%)
+[INFO GPL-1014] Final placement area: 46778.57 (+0.00%)
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |      3608
+    final |     +3.1% |      42 |      50 |            42 |         0
+---------------------------------------------------------------------
+[INFO RSZ-0034] Found 42 slew violations.
+[INFO RSZ-0036] Found 3 capacitance violations.
+[INFO RSZ-0039] Resized 42 instances.
+[INFO RSZ-0038] Inserted 50 buffers in 42 nets.
+[INFO DPL-0006] Core area: 107503.10 um^2, Instances area: 46579.67 um^2, Utilization: 43.3%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1101] Legalizing using diamond search.
+Movements Summary
+---------------------------------------
+Total cells:                    3619
+Diamond Move Success:           3619 (100.00%)
+Diamond Move Failure:              0
+Rip-up and replace Success:        0 (  0.00% of diamond failures)
+Rip-up and replace Failure:        0
+Total Placement Failures:          0
+---------------------------------------
+Placement Analysis
+---------------------------------
+total displacement       7511.8 u
+average displacement        1.5 u
+max displacement           17.7 u
+original HPWL           65521.5 u
+legalized HPWL          72977.5 u
+delta HPWL                   11 %
+
+wns max 0.00
+tns max 0.00
+[INFO CTS-0050] Root buffer is sky130_fd_sc_hd__clkbuf_16.
+[INFO CTS-0051] Sink buffer is sky130_fd_sc_hd__clkbuf_8.
+[INFO CTS-0052] The following clock buffers will be used for CTS:
+                    sky130_fd_sc_hd__clkbuf_4
+                    sky130_fd_sc_hd__clkbuf_8
+[INFO CTS-0049] Characterization buffer is sky130_fd_sc_hd__clkbuf_8.
+[INFO CTS-0007] Net "wclk" found for clock "wclk".
+[INFO CTS-0010]  Clock net "wclk" has 1050 sinks.
+[INFO CTS-0007] Net "rclk" found for clock "rclk".
+[INFO CTS-0010]  Clock net "rclk" has 58 sinks.
+[INFO CTS-0008] TritonCTS found 2 clock nets.
+[INFO CTS-0097] Characterization used 2 buffer(s) types.
+[INFO CTS-0201] 0 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net wclk.
+[INFO CTS-0028]  Total number of sinks: 1050.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 13600  dbu (13 um).
+[INFO CTS-0206] Best clustering solution was found from max clustering size of 11 and max clustering diameter of 69.
+[INFO CTS-0019]  Total number of sinks after clustering: 110.
+[INFO CTS-0024]  Normalized sink region: [(1.49419, 2.42088), (23.6283, 23.5449)].
+[INFO CTS-0025]     Width:  22.1341.
+[INFO CTS-0026]     Height: 21.1241.
+ Level 1
+    Direction: Horizontal
+    Sinks per sub-region: 55
+    Sub-region size: 11.0671 X 21.1241
+[INFO CTS-0034]     Segment length (rounded): 6.
+ Level 2
+    Direction: Vertical
+    Sinks per sub-region: 28
+    Sub-region size: 11.0671 X 10.5620
+[INFO CTS-0034]     Segment length (rounded): 6.
+ Level 3
+    Direction: Horizontal
+    Sinks per sub-region: 14
+    Sub-region size: 5.5335 X 10.5620
+[INFO CTS-0034]     Segment length (rounded): 2.
+[INFO CTS-0032]  Stop criterion found. Max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 110.
+[INFO CTS-0201] 0 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net rclk.
+[INFO CTS-0028]  Total number of sinks: 58.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 13600  dbu (13 um).
+[INFO CTS-0023]  Original sink region: [(10845, 15020), (332385, 333140)].
+[INFO CTS-0024]  Normalized sink region: [(0.797426, 1.10441), (24.4401, 24.4956)].
+[INFO CTS-0025]     Width:  23.6426.
+[INFO CTS-0026]     Height: 23.3912.
+ Level 1
+    Direction: Horizontal
+    Sinks per sub-region: 29
+    Sub-region size: 11.8213 X 23.3912
+[INFO CTS-0034]     Segment length (rounded): 6.
+ Level 2
+    Direction: Vertical
+    Sinks per sub-region: 15
+    Sub-region size: 11.8213 X 11.6956
+[INFO CTS-0034]     Segment length (rounded): 6.
+ Level 3
+    Direction: Horizontal
+    Sinks per sub-region: 8
+    Sub-region size: 5.9107 X 11.6956
+[INFO CTS-0034]     Segment length (rounded): 2.
+[INFO CTS-0032]  Stop criterion found. Max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 58.
+[INFO CTS-0018]     Created 119 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 3.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 3.
+[INFO CTS-0015]     Created 119 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 6:1, 7:2, 8:7, 9:38, 10:50, 11:12, 13:3, 14:4, 15:1..
+[INFO CTS-0017]     Max level of the clock tree: 3.
+[INFO CTS-0018]     Created 9 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 2.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 2.
+[INFO CTS-0015]     Created 9 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 5:2, 6:1, 7:2, 8:2, 12:1..
+[INFO CTS-0017]     Max level of the clock tree: 3.
+[INFO CTS-0098] Clock net "wclk"
+[INFO CTS-0099]  Sinks 1143
+[INFO CTS-0100]  Leaf buffers 110
+[INFO CTS-0101]  Average sink wire length 547.05 um
+[INFO CTS-0102]  Path depth 2 - 3
+[INFO CTS-0207]  Dummy loads inserted 93
+[INFO CTS-0098] Clock net "rclk"
+[INFO CTS-0099]  Sinks 65
+[INFO CTS-0100]  Leaf buffers 0
+[INFO CTS-0101]  Average sink wire length 547.51 um
+[INFO CTS-0102]  Path depth 2 - 2
+[INFO CTS-0207]  Dummy loads inserted 7
+[INFO DPL-0006] Core area: 107503.10 um^2, Instances area: 49578.80 um^2, Utilization: 46.1%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1101] Legalizing using diamond search.
+Movements Summary
+---------------------------------------
+Total cells:                    3847
+Diamond Move Success:           3847 (100.00%)
+Diamond Move Failure:              0
+Rip-up and replace Success:        0 (  0.00% of diamond failures)
+Rip-up and replace Failure:        0
+Total Placement Failures:          0
+---------------------------------------
+Placement Analysis
+---------------------------------
+total displacement       1320.9 u
+average displacement        0.3 u
+max displacement           15.1 u
+original HPWL           82773.2 u
+legalized HPWL          83378.7 u
+delta HPWL                    1 %
+
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove BufferMove CloneMove SplitLoadMove 
+[INFO RSZ-0098] No setup violations found
+[INFO RSZ-0033] No hold violations found.
+[INFO DPL-0006] Core area: 107503.10 um^2, Instances area: 49578.80 um^2, Utilization: 46.1%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1101] Legalizing using diamond search.
+Movements Summary
+---------------------------------------
+Total cells:                    3847
+Diamond Move Success:           3847 (100.00%)
+Diamond Move Failure:              0
+Rip-up and replace Success:        0 (  0.00% of diamond failures)
+Rip-up and replace Failure:        0
+Total Placement Failures:          0
+---------------------------------------
+Placement Analysis
+---------------------------------
+total displacement          0.0 u
+average displacement        0.0 u
+max displacement            0.0 u
+original HPWL           83378.7 u
+legalized HPWL          83378.7 u
+delta HPWL                    0 %
+
+wns max 0.00
+tns max 0.00
+[INFO GRT-0020] Min routing layer: met1
+[INFO GRT-0021] Max routing layer: met5
+[INFO GRT-0022] Global adjustment: 0%
+[INFO GRT-0023] Grid origin: (0, 0)
+[INFO GRT-0088] Layer li1     Track-Pitch = 0.4600  line-2-Via Pitch: 0.3400
+[INFO GRT-0088] Layer met1    Track-Pitch = 0.3400  line-2-Via Pitch: 0.3400
+[INFO GRT-0088] Layer met2    Track-Pitch = 0.4600  line-2-Via Pitch: 0.3500
+[INFO GRT-0088] Layer met3    Track-Pitch = 0.6800  line-2-Via Pitch: 0.6150
+[INFO GRT-0088] Layer met4    Track-Pitch = 0.9200  line-2-Via Pitch: 1.0400
+[INFO GRT-0088] Layer met5    Track-Pitch = 3.4000  line-2-Via Pitch: 3.1100
+[INFO GRT-0003] Macros: 0
+[INFO GRT-0004] Blockages: 15514
+[INFO GRT-0019] Found 130 clock nets.
+[INFO GRT-0001] Minimum degree: 2
+[INFO GRT-0002] Maximum degree: 149
+
+[INFO GRT-0053] Routing resources analysis:
+          Routing      Original      Derated      Resource
+Layer     Direction    Resources     Resources    Reduction (%)
+---------------------------------------------------------------
+li1        Vertical            0             0          0.00%
+met1       Horizontal      34042         34042          0.00%
+met2       Vertical        32440         32440          0.00%
+met3       Horizontal      23674         23674          0.00%
+met4       Vertical        16028         16028          0.00%
+met5       Horizontal       3639          3639          0.00%
+---------------------------------------------------------------
+
+[INFO GRT-0197] Via related to pin nodes: 22767
+[INFO GRT-0198] Via related Steiner nodes: 617
+[INFO GRT-0199] Via filling finished.
+[INFO GRT-0111] Final number of vias: 28798
+[INFO GRT-0112] Final usage 3D: 104686
+
+[INFO GRT-0096] Final congestion report:
+Layer         Resource        Demand        Usage (%)    Max H / Max V / Total Overflow
+---------------------------------------------------------------------------------------
+li1                  0             0            0.00%             0 /  0 /  0
+met1             34042          9188           26.99%             0 /  0 /  0
+met2             32440          8958           27.61%             0 /  0 /  0
+met3             23674           125            0.53%             0 /  0 /  0
+met4             16028            21            0.13%             0 /  0 /  0
+met5              3639             0            0.00%             0 /  0 /  0
+---------------------------------------------------------------------------------------
+Total           109823         18292           16.66%             0 /  0 /  0
+
+[INFO GRT-0018] Total wirelength: 194000 um
+[INFO GRT-0014] Routed nets: 3785
+[INFO GRT-0303] Global routing runtime = 00:00:00
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove BufferMove CloneMove SplitLoadMove 
+[INFO RSZ-0098] No setup violations found
+[INFO RSZ-0033] No hold violations found.
+[INFO DRT-0149] Reading tech and libs.
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via2
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via2
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
+
+Units:                1000
+Number of layers:     13
+Number of macros:     437
+Number of vias:       29
+Number of viarulegen: 25
+
+[INFO DRT-0150] Reading design.
+[WARNING DRT-0120] Large net net35 has 149 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net49 has 105 pins which may impact routing performance. Consider optimization.
+
+Design:                   async_fifo
+Die area:                 ( 0 0 ) ( 349500 349500 )
+Number of track patterns: 12
+Number of DEF vias:       0
+Number of components:     5250
+Number of terminals:      72
+Number of snets:          2
+Number of nets:           3785
+
+[INFO DRT-0167] List of default vias:
+  Layer via
+    default via: M1M2_PR
+  Layer via2
+    default via: M2M3_PR
+  Layer via3
+    default via: M3M4_PR
+  Layer via4
+    default via: M4M5_PR
+[INFO DRT-0162] Library cell analysis.
+[INFO DRT-0163] Instance analysis.
+[INFO DRT-0164] Number of unique instances = 112.
+[INFO DRT-0168] Init region query.
+[INFO DRT-0024]   Complete FR_MASTERSLICE.
+[INFO DRT-0024]   Complete licon.
+[INFO DRT-0024]   Complete li1.
+[INFO DRT-0024]   Complete mcon.
+[INFO DRT-0024]   Complete met1.
+[INFO DRT-0024]   Complete via.
+[INFO DRT-0024]   Complete met2.
+[INFO DRT-0024]   Complete via2.
+[INFO DRT-0024]   Complete met3.
+[INFO DRT-0024]   Complete via3.
+[INFO DRT-0024]   Complete met4.
+[INFO DRT-0024]   Complete via4.
+[INFO DRT-0024]   Complete met5.
+[INFO DRT-0033] FR_MASTERSLICE shape region query size = 0.
+[INFO DRT-0033] licon shape region query size = 0.
+[INFO DRT-0033] li1 shape region query size = 147567.
+[INFO DRT-0033] mcon shape region query size = 0.
+[INFO DRT-0033] met1 shape region query size = 21250.
+[INFO DRT-0033] via shape region query size = 7260.
+[INFO DRT-0033] met2 shape region query size = 4391.
+[INFO DRT-0033] via2 shape region query size = 5808.
+[INFO DRT-0033] met3 shape region query size = 4393.
+[INFO DRT-0033] via3 shape region query size = 5808.
+[INFO DRT-0033] met4 shape region query size = 1764.
+[INFO DRT-0033] via4 shape region query size = 288.
+[INFO DRT-0033] met5 shape region query size = 312.
+[INFO DRT-0165] Start pin access.
+[INFO DRT-0078]   Complete 865 pins.
+[INFO DRT-0079]   Complete 100 unique inst patterns.
+[INFO DRT-0081]   Complete 112 unique inst patterns.
+[INFO DRT-0084]   Complete 3125 groups.
+#scanned instances     = 5250
+#unique  instances     = 112
+#stdCellGenAp          = 3438
+#stdCellValidPlanarAp  = 25
+#stdCellValidViaAp     = 2581
+#stdCellPinNoAp        = 0
+#stdCellPinCnt         = 13754
+#instTermValidViaApCnt = 0
+#macroGenAp            = 0
+#macroValidPlanarAp    = 0
+#macroValidViaAp       = 0
+#macroNoAp             = 0
+[INFO DRT-0166] Complete pin access.
+[INFO DRT-0267] cpu time = 00:01:58, elapsed time = 00:01:58, memory = 298.78 (MB), peak = 314.76 (MB)
+
+[INFO DRT-0157] Number of guides:     31153
+
+[INFO DRT-0169] Post process guides.
+[INFO DRT-0176] GCELLGRID X 0 DO 50 STEP 6900 ;
+[INFO DRT-0177] GCELLGRID Y 0 DO 50 STEP 6900 ;
+[INFO DRT-0028]   Complete FR_MASTERSLICE.
+[INFO DRT-0028]   Complete licon.
+[INFO DRT-0028]   Complete li1.
+[INFO DRT-0028]   Complete mcon.
+[INFO DRT-0028]   Complete met1.
+[INFO DRT-0028]   Complete via.
+[INFO DRT-0028]   Complete met2.
+[INFO DRT-0028]   Complete via2.
+[INFO DRT-0028]   Complete met3.
+[INFO DRT-0028]   Complete via3.
+[INFO DRT-0028]   Complete met4.
+[INFO DRT-0028]   Complete via4.
+[INFO DRT-0028]   Complete met5.
+[INFO DRT-0178] Init guide query.
+[INFO DRT-0035]   Complete FR_MASTERSLICE (guide).
+[INFO DRT-0035]   Complete licon (guide).
+[INFO DRT-0035]   Complete li1 (guide).
+[INFO DRT-0035]   Complete mcon (guide).
+[INFO DRT-0035]   Complete met1 (guide).
+[INFO DRT-0035]   Complete via (guide).
+[INFO DRT-0035]   Complete met2 (guide).
+[INFO DRT-0035]   Complete via2 (guide).
+[INFO DRT-0035]   Complete met3 (guide).
+[INFO DRT-0035]   Complete via3 (guide).
+[INFO DRT-0035]   Complete met4 (guide).
+[INFO DRT-0035]   Complete via4 (guide).
+[INFO DRT-0035]   Complete met5 (guide).
+[INFO DRT-0036] FR_MASTERSLICE guide region query size = 0.
+[INFO DRT-0036] licon guide region query size = 0.
+[INFO DRT-0036] li1 guide region query size = 11093.
+[INFO DRT-0036] mcon guide region query size = 0.
+[INFO DRT-0036] met1 guide region query size = 9281.
+[INFO DRT-0036] via guide region query size = 0.
+[INFO DRT-0036] met2 guide region query size = 4588.
+[INFO DRT-0036] via2 guide region query size = 0.
+[INFO DRT-0036] met3 guide region query size = 46.
+[INFO DRT-0036] via3 guide region query size = 0.
+[INFO DRT-0036] met4 guide region query size = 2.
+[INFO DRT-0036] via4 guide region query size = 0.
+[INFO DRT-0036] met5 guide region query size = 0.
+[INFO DRT-0179] Init gr pin query.
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 306.63 (MB), peak = 314.76 (MB)
+[INFO DRT-0245] skipped writing guide updates to database.
+[INFO DRT-0181] Start track assignment.
+[INFO DRT-0184] Done with 15683 vertical wires in 1 frboxes and 9327 horizontal wires in 1 frboxes.
+[INFO DRT-0186] Done with 1585 vertical wires in 1 frboxes and 2726 horizontal wires in 1 frboxes.
+[INFO DRT-0182] Complete track assignment.
+[INFO DRT-0267] cpu time = 00:00:02, elapsed time = 00:00:02, memory = 344.73 (MB), peak = 344.38 (MB)
+[INFO DRT-0187] Start routing data preparation.
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 344.73 (MB), peak = 344.38 (MB)
+[INFO DRT-0194] Start detail routing.
+[INFO DRT-0195] Start 0th optimization iteration.
+    Completing 10% with 0 violations.
+    elapsed time = 00:00:10, memory = 378.16 (MB).
+    Completing 20% with 0 violations.
+    elapsed time = 00:00:30, memory = 426.70 (MB).
+    Completing 30% with 429 violations.
+    elapsed time = 00:00:44, memory = 454.41 (MB).
+    Completing 40% with 429 violations.
+    elapsed time = 00:01:03, memory = 460.66 (MB).
+    Completing 50% with 429 violations.
+    elapsed time = 00:01:18, memory = 461.79 (MB).
+    Completing 60% with 770 violations.
+    elapsed time = 00:01:38, memory = 467.69 (MB).
+    Completing 70% with 770 violations.
+    elapsed time = 00:01:55, memory = 467.70 (MB).
+    Completing 80% with 1181 violations.
+    elapsed time = 00:02:06, memory = 467.70 (MB).
+    Completing 90% with 1181 violations.
+    elapsed time = 00:02:30, memory = 467.70 (MB).
+    Completing 100% with 1555 violations.
+    elapsed time = 00:02:36, memory = 467.70 (MB).
+[INFO DRT-0199]   Number of violations = 2154.
+Viol/Layer         li1   mcon   met1    via   met2   met3
+Cut Spacing          0      1      0      0      0      0
+Metal Spacing        0      0    366      0     81      0
+Recheck             15      0    412      0    168      4
+Short                0      0    966      1    140      0
+[INFO DRT-0267] cpu time = 00:02:37, elapsed time = 00:02:37, memory = 699.62 (MB), peak = 699.25 (MB)
+Total wire length = 131214 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 67372 um.
+Total wire length on LAYER met2 = 62425 um.
+Total wire length on LAYER met3 = 1265 um.
+Total wire length on LAYER met4 = 151 um.
+Total wire length on LAYER met5 = 0 um.
+Total number of vias = 29896.
+Up-via summary (total 29896):
+
+------------------------
+ FR_MASTERSLICE        0
+            li1    13901
+           met1    15861
+           met2      127
+           met3        7
+           met4        0
+------------------------
+               29896
+
+
+[INFO DRT-0195] Start 1st optimization iteration.
+    Completing 10% with 2154 violations.
+    elapsed time = 00:00:07, memory = 699.62 (MB).
+    Completing 20% with 2154 violations.
+    elapsed time = 00:00:23, memory = 699.62 (MB).
+    Completing 30% with 1699 violations.
+    elapsed time = 00:00:34, memory = 699.63 (MB).
+    Completing 40% with 1699 violations.
+    elapsed time = 00:00:54, memory = 699.63 (MB).
+    Completing 50% with 1699 violations.
+    elapsed time = 00:01:11, memory = 699.63 (MB).
+    Completing 60% with 1391 violations.
+    elapsed time = 00:01:27, memory = 699.63 (MB).
+    Completing 70% with 1391 violations.
+    elapsed time = 00:01:42, memory = 699.63 (MB).
+    Completing 80% with 946 violations.
+    elapsed time = 00:01:51, memory = 699.63 (MB).
+    Completing 90% with 946 violations.
+    elapsed time = 00:02:07, memory = 699.63 (MB).
+    Completing 100% with 549 violations.
+    elapsed time = 00:02:13, memory = 699.63 (MB).
+[INFO DRT-0199]   Number of violations = 549.
+Viol/Layer        met1   met2
+Metal Spacing      101     36
+Min Hole             1      0
+Short              373     38
+[INFO DRT-0267] cpu time = 00:02:14, elapsed time = 00:02:14, memory = 699.64 (MB), peak = 699.25 (MB)
+Total wire length = 130338 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 66623 um.
+Total wire length on LAYER met2 = 62145 um.
+Total wire length on LAYER met3 = 1428 um.
+Total wire length on LAYER met4 = 141 um.
+Total wire length on LAYER met5 = 0 um.
+Total number of vias = 29688.
+Up-via summary (total 29688):
+
+------------------------
+ FR_MASTERSLICE        0
+            li1    13885
+           met1    15684
+           met2      115
+           met3        4
+           met4        0
+------------------------
+               29688
+
+
+[INFO DRT-0195] Start 2nd optimization iteration.
+    Completing 10% with 549 violations.
+    elapsed time = 00:00:05, memory = 699.64 (MB).
+    Completing 20% with 549 violations.
+    elapsed time = 00:00:19, memory = 699.64 (MB).
+    Completing 30% with 562 violations.
+    elapsed time = 00:00:32, memory = 699.64 (MB).
+    Completing 40% with 562 violations.
+    elapsed time = 00:00:43, memory = 699.64 (MB).
+    Completing 50% with 562 violations.
+    elapsed time = 00:01:03, memory = 699.64 (MB).
+    Completing 60% with 489 violations.
+    elapsed time = 00:01:20, memory = 699.64 (MB).
+    Completing 70% with 489 violations.
+    elapsed time = 00:01:32, memory = 699.64 (MB).
+    Completing 80% with 547 violations.
+    elapsed time = 00:01:39, memory = 699.64 (MB).
+    Completing 90% with 547 violations.
+    elapsed time = 00:01:53, memory = 699.64 (MB).
+    Completing 100% with 525 violations.
+    elapsed time = 00:02:03, memory = 699.64 (MB).
+[INFO DRT-0199]   Number of violations = 525.
+Viol/Layer        mcon   met1   met2
+Cut Spacing          1      0      0
+Metal Spacing        0    108     16
+Short                0    376     24
+[INFO DRT-0267] cpu time = 00:02:03, elapsed time = 00:02:03, memory = 699.68 (MB), peak = 699.25 (MB)
+Total wire length = 129921 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 66386 um.
+Total wire length on LAYER met2 = 61918 um.
+Total wire length on LAYER met3 = 1476 um.
+Total wire length on LAYER met4 = 140 um.
+Total wire length on LAYER met5 = 0 um.
+Total number of vias = 29498.
+Up-via summary (total 29498):
+
+------------------------
+ FR_MASTERSLICE        0
+            li1    13877
+           met1    15501
+           met2      116
+           met3        4
+           met4        0
+------------------------
+               29498
+
+
+[INFO DRT-0195] Start 3rd optimization iteration.
+    Completing 10% with 525 violations.
+    elapsed time = 00:00:03, memory = 699.68 (MB).
+    Completing 20% with 525 violations.
+    elapsed time = 00:00:11, memory = 699.68 (MB).
+    Completing 30% with 417 violations.
+    elapsed time = 00:00:15, memory = 699.68 (MB).
+    Completing 40% with 417 violations.
+    elapsed time = 00:00:23, memory = 699.68 (MB).
+    Completing 50% with 417 violations.
+    elapsed time = 00:00:32, memory = 699.68 (MB).
+    Completing 60% with 253 violations.
+    elapsed time = 00:00:39, memory = 699.68 (MB).
+    Completing 70% with 253 violations.
+    elapsed time = 00:00:44, memory = 699.68 (MB).
+    Completing 80% with 150 violations.
+    elapsed time = 00:00:50, memory = 699.68 (MB).
+    Completing 90% with 150 violations.
+    elapsed time = 00:01:08, memory = 699.68 (MB).
+    Completing 100% with 36 violations.
+    elapsed time = 00:01:12, memory = 699.68 (MB).
+[INFO DRT-0199]   Number of violations = 36.
+Viol/Layer        met1   met2
+Metal Spacing       11      7
+Short               18      0
+[INFO DRT-0267] cpu time = 00:01:12, elapsed time = 00:01:12, memory = 699.68 (MB), peak = 699.25 (MB)
+Total wire length = 129781 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 64027 um.
+Total wire length on LAYER met2 = 61856 um.
+Total wire length on LAYER met3 = 3672 um.
+Total wire length on LAYER met4 = 224 um.
+Total wire length on LAYER met5 = 0 um.
+Total number of vias = 29838.
+Up-via summary (total 29838):
+
+------------------------
+ FR_MASTERSLICE        0
+            li1    13878
+           met1    15553
+           met2      396
+           met3       11
+           met4        0
+------------------------
+               29838
+
+
+[INFO DRT-0195] Start 4th guides tiles iteration.
+    Completing 10% with 36 violations.
+    elapsed time = 00:00:00, memory = 699.69 (MB).
+    Completing 20% with 36 violations.
+    elapsed time = 00:00:00, memory = 699.69 (MB).
+    Completing 40% with 36 violations.
+    elapsed time = 00:00:00, memory = 699.69 (MB).
+    Completing 50% with 0 violations.
+    elapsed time = 00:00:00, memory = 699.69 (MB).
+    Completing 70% with 0 violations.
+    elapsed time = 00:00:00, memory = 699.69 (MB).
+    Completing 80% with 0 violations.
+    elapsed time = 00:00:00, memory = 699.69 (MB).
+    Completing 100% with 0 violations.
+    elapsed time = 00:00:00, memory = 699.69 (MB).
+[INFO DRT-0199]   Number of violations = 0.
+[INFO DRT-0267] cpu time = 00:00:01, elapsed time = 00:00:01, memory = 699.69 (MB), peak = 699.25 (MB)
+Total wire length = 129778 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 64024 um.
+Total wire length on LAYER met2 = 61855 um.
+Total wire length on LAYER met3 = 3674 um.
+Total wire length on LAYER met4 = 224 um.
+Total wire length on LAYER met5 = 0 um.
+Total number of vias = 29828.
+Up-via summary (total 29828):
+
+------------------------
+ FR_MASTERSLICE        0
+            li1    13877
+           met1    15551
+           met2      389
+           met3       11
+           met4        0
+------------------------
+               29828
+
+
+[WARNING DRT-0290] Warning: no DRC report specified, skipped writing DRC report
+[INFO DRT-0198] Complete detail routing.
+Total wire length = 129778 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 64024 um.
+Total wire length on LAYER met2 = 61855 um.
+Total wire length on LAYER met3 = 3674 um.
+Total wire length on LAYER met4 = 224 um.
+Total wire length on LAYER met5 = 0 um.
+Total number of vias = 29828.
+Up-via summary (total 29828):
+
+------------------------
+ FR_MASTERSLICE        0
+            li1    13877
+           met1    15551
+           met2      389
+           met3       11
+           met4        0
+------------------------
+               29828
+
+
+[INFO DRT-0267] cpu time = 00:08:09, elapsed time = 00:08:09, memory = 699.70 (MB), peak = 699.25 (MB)
+
+[INFO DRT-0180] Post processing.
+[INFO DPL-0001] Placed 9966 filler instances.
+wns max 0.00
+tns max 0.00
+Design area 49579 um^2 46% utilization.

@@ -1,0 +1,455 @@
+[WARNING STA-0503] report_checks -group_count is deprecated. Use -group_path_count instead.
+Startpoint: _5962_ (rising edge-triggered flip-flop clocked by wclk)
+Endpoint: _5988_ (recovery check against rising-edge clock wclk)
+Path Group: asynchronous
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock wclk (rise edge)
+   0.75    0.75   clock network delay (propagated)
+   0.00    0.75 ^ _5962_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.98    1.73 ^ _5962_/Q (sky130_fd_sc_hd__dfrtp_1)
+   0.01    1.74 ^ _5988_/RESET_B (sky130_fd_sc_hd__dfrtp_1)
+           1.74   data arrival time
+
+  10.00   10.00   clock wclk (rise edge)
+   0.75   10.75   clock network delay (propagated)
+  -0.25   10.50   clock uncertainty
+   0.00   10.50   clock reconvergence pessimism
+          10.50 ^ _5988_/CLK (sky130_fd_sc_hd__dfrtp_1)
+  -0.01   10.49   library recovery time
+          10.49   data required time
+---------------------------------------------------------
+          10.49   data required time
+          -1.74   data arrival time
+---------------------------------------------------------
+           8.75   slack (MET)
+
+
+Startpoint: _5962_ (rising edge-triggered flip-flop clocked by wclk)
+Endpoint: _6002_ (recovery check against rising-edge clock wclk)
+Path Group: asynchronous
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock wclk (rise edge)
+   0.75    0.75   clock network delay (propagated)
+   0.00    0.75 ^ _5962_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.98    1.73 ^ _5962_/Q (sky130_fd_sc_hd__dfrtp_1)
+   0.01    1.74 ^ _6002_/RESET_B (sky130_fd_sc_hd__dfrtp_1)
+           1.74   data arrival time
+
+  10.00   10.00   clock wclk (rise edge)
+   0.75   10.75   clock network delay (propagated)
+  -0.25   10.50   clock uncertainty
+   0.00   10.50   clock reconvergence pessimism
+          10.50 ^ _6002_/CLK (sky130_fd_sc_hd__dfrtp_1)
+  -0.01   10.49   library recovery time
+          10.49   data required time
+---------------------------------------------------------
+          10.49   data required time
+          -1.74   data arrival time
+---------------------------------------------------------
+           8.75   slack (MET)
+
+
+Startpoint: _5962_ (rising edge-triggered flip-flop clocked by wclk)
+Endpoint: _5989_ (recovery check against rising-edge clock wclk)
+Path Group: asynchronous
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock wclk (rise edge)
+   0.75    0.75   clock network delay (propagated)
+   0.00    0.75 ^ _5962_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.98    1.73 ^ _5962_/Q (sky130_fd_sc_hd__dfrtp_1)
+   0.00    1.74 ^ _5989_/RESET_B (sky130_fd_sc_hd__dfrtp_1)
+           1.74   data arrival time
+
+  10.00   10.00   clock wclk (rise edge)
+   0.75   10.75   clock network delay (propagated)
+  -0.25   10.50   clock uncertainty
+   0.00   10.50   clock reconvergence pessimism
+          10.50 ^ _5989_/CLK (sky130_fd_sc_hd__dfrtp_1)
+  -0.01   10.49   library recovery time
+          10.49   data required time
+---------------------------------------------------------
+          10.49   data required time
+          -1.74   data arrival time
+---------------------------------------------------------
+           8.75   slack (MET)
+
+
+Startpoint: _5962_ (rising edge-triggered flip-flop clocked by wclk)
+Endpoint: _6000_ (recovery check against rising-edge clock wclk)
+Path Group: asynchronous
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock wclk (rise edge)
+   0.75    0.75   clock network delay (propagated)
+   0.00    0.75 ^ _5962_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.98    1.73 ^ _5962_/Q (sky130_fd_sc_hd__dfrtp_1)
+   0.00    1.74 ^ _6000_/RESET_B (sky130_fd_sc_hd__dfrtp_1)
+           1.74   data arrival time
+
+  10.00   10.00   clock wclk (rise edge)
+   0.75   10.75   clock network delay (propagated)
+  -0.25   10.50   clock uncertainty
+   0.00   10.50   clock reconvergence pessimism
+          10.50 ^ _6000_/CLK (sky130_fd_sc_hd__dfrtp_1)
+  -0.01   10.49   library recovery time
+          10.49   data required time
+---------------------------------------------------------
+          10.49   data required time
+          -1.74   data arrival time
+---------------------------------------------------------
+           8.75   slack (MET)
+
+
+Startpoint: _5962_ (rising edge-triggered flip-flop clocked by wclk)
+Endpoint: _5982_ (recovery check against rising-edge clock wclk)
+Path Group: asynchronous
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock wclk (rise edge)
+   0.75    0.75   clock network delay (propagated)
+   0.00    0.75 ^ _5962_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.98    1.73 ^ _5962_/Q (sky130_fd_sc_hd__dfrtp_1)
+   0.00    1.74 ^ _5982_/RESET_B (sky130_fd_sc_hd__dfrtp_1)
+           1.74   data arrival time
+
+  10.00   10.00   clock wclk (rise edge)
+   0.75   10.75   clock network delay (propagated)
+  -0.25   10.50   clock uncertainty
+   0.00   10.50   clock reconvergence pessimism
+          10.50 ^ _5982_/CLK (sky130_fd_sc_hd__dfrtp_1)
+  -0.01   10.49   library recovery time
+          10.49   data required time
+---------------------------------------------------------
+          10.49   data required time
+          -1.74   data arrival time
+---------------------------------------------------------
+           8.75   slack (MET)
+
+
+Startpoint: r_en (input port clocked by rclk)
+Endpoint: _5954_ (rising edge-triggered flip-flop clocked by rclk)
+Path Group: rclk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock rclk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   5.30    5.30 ^ input external delay
+   0.04    5.34 ^ r_en (in)
+   0.53    5.86 ^ _2446_/Y (sky130_fd_sc_hd__nor2b_4)
+   0.28    6.14 ^ load_slew32/X (sky130_fd_sc_hd__buf_12)
+   0.14    6.28 v _2449_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.28    6.56 ^ _2463_/Y (sky130_fd_sc_hd__xnor2_1)
+   0.16    6.72 ^ _2467_/Y (sky130_fd_sc_hd__xnor2_1)
+   0.14    6.85 v _2468_/Y (sky130_fd_sc_hd__nand4_1)
+   0.23    7.08 ^ _2471_/Y (sky130_fd_sc_hd__nor3_1)
+   0.00    7.08 ^ _5954_/D (sky130_fd_sc_hd__dfstp_2)
+           7.08   data arrival time
+
+  13.33   13.33   clock rclk (rise edge)
+   0.53   13.86   clock network delay (propagated)
+  -0.25   13.61   clock uncertainty
+   0.00   13.61   clock reconvergence pessimism
+          13.61 ^ _5954_/CLK (sky130_fd_sc_hd__dfstp_2)
+  -0.08   13.53   library setup time
+          13.53   data required time
+---------------------------------------------------------
+          13.53   data required time
+          -7.08   data arrival time
+---------------------------------------------------------
+           6.45   slack (MET)
+
+
+Startpoint: _5175_ (rising edge-triggered flip-flop clocked by rclk)
+Endpoint: rdata[10] (output port clocked by rclk)
+Path Group: rclk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock rclk (rise edge)
+   0.54    0.54   clock network delay (propagated)
+   0.00    0.54 ^ _5175_/CLK (sky130_fd_sc_hd__dfxtp_1)
+   0.72    1.26 ^ _5175_/Q (sky130_fd_sc_hd__dfxtp_1)
+   0.00    1.26 ^ rdata[10] (out)
+           1.26   data arrival time
+
+  13.33   13.33   clock rclk (rise edge)
+   0.00   13.33   clock network delay (propagated)
+  -0.25   13.08   clock uncertainty
+   0.00   13.08   clock reconvergence pessimism
+  -5.30    7.78   output external delay
+           7.78   data required time
+---------------------------------------------------------
+           7.78   data required time
+          -1.26   data arrival time
+---------------------------------------------------------
+           6.52   slack (MET)
+
+
+Startpoint: _5954_ (rising edge-triggered flip-flop clocked by rclk)
+Endpoint: rempty (output port clocked by rclk)
+Path Group: rclk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock rclk (rise edge)
+   0.53    0.53   clock network delay (propagated)
+   0.00    0.53 ^ _5954_/CLK (sky130_fd_sc_hd__dfstp_2)
+   0.73    1.26 ^ _5954_/Q (sky130_fd_sc_hd__dfstp_2)
+   0.00    1.26 ^ rempty (out)
+           1.26   data arrival time
+
+  13.33   13.33   clock rclk (rise edge)
+   0.00   13.33   clock network delay (propagated)
+  -0.25   13.08   clock uncertainty
+   0.00   13.08   clock reconvergence pessimism
+  -5.30    7.78   output external delay
+           7.78   data required time
+---------------------------------------------------------
+           7.78   data required time
+          -1.26   data arrival time
+---------------------------------------------------------
+           6.52   slack (MET)
+
+
+Startpoint: _5170_ (rising edge-triggered flip-flop clocked by rclk)
+Endpoint: rdata[5] (output port clocked by rclk)
+Path Group: rclk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock rclk (rise edge)
+   0.54    0.54   clock network delay (propagated)
+   0.00    0.54 ^ _5170_/CLK (sky130_fd_sc_hd__dfxtp_1)
+   0.68    1.22 ^ _5170_/Q (sky130_fd_sc_hd__dfxtp_1)
+   0.01    1.23 ^ rdata[5] (out)
+           1.23   data arrival time
+
+  13.33   13.33   clock rclk (rise edge)
+   0.00   13.33   clock network delay (propagated)
+  -0.25   13.08   clock uncertainty
+   0.00   13.08   clock reconvergence pessimism
+  -5.30    7.78   output external delay
+           7.78   data required time
+---------------------------------------------------------
+           7.78   data required time
+          -1.23   data arrival time
+---------------------------------------------------------
+           6.55   slack (MET)
+
+
+Startpoint: _5194_ (rising edge-triggered flip-flop clocked by rclk)
+Endpoint: rdata[29] (output port clocked by rclk)
+Path Group: rclk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock rclk (rise edge)
+   0.54    0.54   clock network delay (propagated)
+   0.00    0.54 ^ _5194_/CLK (sky130_fd_sc_hd__dfxtp_1)
+   0.67    1.21 ^ _5194_/Q (sky130_fd_sc_hd__dfxtp_1)
+   0.00    1.21 ^ rdata[29] (out)
+           1.21   data arrival time
+
+  13.33   13.33   clock rclk (rise edge)
+   0.00   13.33   clock network delay (propagated)
+  -0.25   13.08   clock uncertainty
+   0.00   13.08   clock reconvergence pessimism
+  -5.30    7.78   output external delay
+           7.78   data required time
+---------------------------------------------------------
+           7.78   data required time
+          -1.21   data arrival time
+---------------------------------------------------------
+           6.57   slack (MET)
+
+
+Startpoint: w_en (input port clocked by wclk)
+Endpoint: _5994_ (rising edge-triggered flip-flop clocked by wclk)
+Path Group: wclk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock wclk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   4.00    4.00 ^ input external delay
+   0.06    4.06 ^ w_en (in)
+   0.40    4.45 v _2479_/Y (sky130_fd_sc_hd__nand4b_1)
+   0.78    5.24 ^ _2485_/Y (sky130_fd_sc_hd__nor2_4)
+   0.25    5.49 ^ load_slew31/X (sky130_fd_sc_hd__buf_16)
+   0.08    5.58 v _2487_/Y (sky130_fd_sc_hd__nor2_1)
+   0.33    5.90 v _2488_/X (sky130_fd_sc_hd__mux2_1)
+   0.15    6.06 v _2490_/X (sky130_fd_sc_hd__xor2_1)
+   0.17    6.23 ^ _2502_/Y (sky130_fd_sc_hd__nor3_1)
+   0.00    6.23 ^ _5994_/D (sky130_fd_sc_hd__dfrtp_1)
+           6.23   data arrival time
+
+  10.00   10.00   clock wclk (rise edge)
+   0.75   10.75   clock network delay (propagated)
+  -0.25   10.50   clock uncertainty
+   0.00   10.50   clock reconvergence pessimism
+          10.50 ^ _5994_/CLK (sky130_fd_sc_hd__dfrtp_1)
+  -0.08   10.42   library setup time
+          10.42   data required time
+---------------------------------------------------------
+          10.42   data required time
+          -6.23   data arrival time
+---------------------------------------------------------
+           4.19   slack (MET)
+
+
+Startpoint: w_en (input port clocked by wclk)
+Endpoint: _5129_ (rising edge-triggered flip-flop clocked by wclk)
+Path Group: wclk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock wclk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   4.00    4.00 ^ input external delay
+   0.06    4.06 ^ w_en (in)
+   0.28    4.33 ^ _2472_/Y (sky130_fd_sc_hd__nor2b_1)
+   0.11    4.44 v _3894_/Y (sky130_fd_sc_hd__nand2_1)
+   0.44    4.88 v _3896_/X (sky130_fd_sc_hd__or2_0)
+   0.65    5.53 ^ _4563_/Y (sky130_fd_sc_hd__nor2_4)
+   0.25    5.77 ^ load_slew3/X (sky130_fd_sc_hd__buf_16)
+   0.36    6.13 v _4592_/X (sky130_fd_sc_hd__mux2_1)
+   0.00    6.13 v _5129_/D (sky130_fd_sc_hd__dfxtp_1)
+           6.13   data arrival time
+
+  10.00   10.00   clock wclk (rise edge)
+   0.75   10.75   clock network delay (propagated)
+  -0.25   10.50   clock uncertainty
+   0.00   10.50   clock reconvergence pessimism
+          10.50 ^ _5129_/CLK (sky130_fd_sc_hd__dfxtp_1)
+  -0.11   10.39   library setup time
+          10.39   data required time
+---------------------------------------------------------
+          10.39   data required time
+          -6.13   data arrival time
+---------------------------------------------------------
+           4.26   slack (MET)
+
+
+Startpoint: w_en (input port clocked by wclk)
+Endpoint: _5120_ (rising edge-triggered flip-flop clocked by wclk)
+Path Group: wclk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock wclk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   4.00    4.00 ^ input external delay
+   0.06    4.06 ^ w_en (in)
+   0.28    4.33 ^ _2472_/Y (sky130_fd_sc_hd__nor2b_1)
+   0.11    4.44 v _3894_/Y (sky130_fd_sc_hd__nand2_1)
+   0.44    4.88 v _3896_/X (sky130_fd_sc_hd__or2_0)
+   0.65    5.53 ^ _4563_/Y (sky130_fd_sc_hd__nor2_4)
+   0.25    5.77 ^ load_slew3/X (sky130_fd_sc_hd__buf_16)
+   0.36    6.13 v _4583_/X (sky130_fd_sc_hd__mux2_1)
+   0.00    6.13 v _5120_/D (sky130_fd_sc_hd__dfxtp_1)
+           6.13   data arrival time
+
+  10.00   10.00   clock wclk (rise edge)
+   0.75   10.75   clock network delay (propagated)
+  -0.25   10.50   clock uncertainty
+   0.00   10.50   clock reconvergence pessimism
+          10.50 ^ _5120_/CLK (sky130_fd_sc_hd__dfxtp_1)
+  -0.11   10.39   library setup time
+          10.39   data required time
+---------------------------------------------------------
+          10.39   data required time
+          -6.13   data arrival time
+---------------------------------------------------------
+           4.26   slack (MET)
+
+
+Startpoint: w_en (input port clocked by wclk)
+Endpoint: _5311_ (rising edge-triggered flip-flop clocked by wclk)
+Path Group: wclk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock wclk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   4.00    4.00 ^ input external delay
+   0.06    4.06 ^ w_en (in)
+   0.28    4.33 ^ _2472_/Y (sky130_fd_sc_hd__nor2b_1)
+   0.11    4.44 v _3894_/Y (sky130_fd_sc_hd__nand2_1)
+   0.44    4.88 v _3896_/X (sky130_fd_sc_hd__or2_0)
+   0.61    5.49 ^ _4697_/Y (sky130_fd_sc_hd__nor2_4)
+   0.27    5.76 ^ load_slew2/X (sky130_fd_sc_hd__buf_12)
+   0.38    6.13 v _4716_/X (sky130_fd_sc_hd__mux2_1)
+   0.00    6.13 v _5311_/D (sky130_fd_sc_hd__dfxtp_1)
+           6.13   data arrival time
+
+  10.00   10.00   clock wclk (rise edge)
+   0.76   10.76   clock network delay (propagated)
+  -0.25   10.51   clock uncertainty
+   0.00   10.51   clock reconvergence pessimism
+          10.51 ^ _5311_/CLK (sky130_fd_sc_hd__dfxtp_1)
+  -0.11   10.40   library setup time
+          10.40   data required time
+---------------------------------------------------------
+          10.40   data required time
+          -6.13   data arrival time
+---------------------------------------------------------
+           4.26   slack (MET)
+
+
+Startpoint: w_en (input port clocked by wclk)
+Endpoint: _5001_ (rising edge-triggered flip-flop clocked by wclk)
+Path Group: wclk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock wclk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   4.00    4.00 ^ input external delay
+   0.06    4.06 ^ w_en (in)
+   0.28    4.33 ^ _2472_/Y (sky130_fd_sc_hd__nor2b_1)
+   0.11    4.44 v _3894_/Y (sky130_fd_sc_hd__nand2_1)
+   0.44    4.88 v _3896_/X (sky130_fd_sc_hd__or2_0)
+   0.63    5.51 ^ _4297_/Y (sky130_fd_sc_hd__nor2_4)
+   0.26    5.77 ^ load_slew4/X (sky130_fd_sc_hd__buf_16)
+   0.36    6.13 v _4326_/X (sky130_fd_sc_hd__mux2_1)
+   0.00    6.13 v _5001_/D (sky130_fd_sc_hd__dfxtp_1)
+           6.13   data arrival time
+
+  10.00   10.00   clock wclk (rise edge)
+   0.75   10.75   clock network delay (propagated)
+  -0.25   10.50   clock uncertainty
+   0.00   10.50   clock reconvergence pessimism
+          10.50 ^ _5001_/CLK (sky130_fd_sc_hd__dfxtp_1)
+  -0.11   10.39   library setup time
+          10.39   data required time
+---------------------------------------------------------
+          10.39   data required time
+          -6.13   data arrival time
+---------------------------------------------------------
+           4.27   slack (MET)
+
+
