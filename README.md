@@ -53,7 +53,7 @@ The async FIFO avoids both problems with a standard recipe (Cummings, SNUG 2002)
 | Read behavior | Registered read: `rdata` updates one `rclk` after an accepted `r_en` |
 | Memory style | Flop array (no SRAM macro) |
 
-**Burst sizing.** Writing 120 words back to back at 100 MHz takes 1.2 µs, during which the reader drains 120 x 75/100 = 90 words. The FIFO must absorb the difference, 120 - 90 = 30 words, and the depth is rounded up to the next power of two (required for Gray pointers), which gives 32.
+**Burst sizing.** Writing 120 words back to back at 100 MHz takes 1.2 µs, during which the reader drains 120 x 75/100 = 90 words. The FIFO must absorb the difference, 120 - 90 = 30 words, and the depth is rounded up to the next power of two (required for Gray pointers), which gives 32. Synchronizer latency still causes a few write stalls: the testbench measured at least 5 stall cycles in a 120 word burst, and `wfull` back pressure prevents any data loss.
 
 **Ports**
 
@@ -190,19 +190,7 @@ yosys -s synth_orig.ys | tee synth.log
 
 The script reads the RTL, flattens the design, maps flops with `dfflibmap`, maps logic with `abc` (target 10 ns), and writes `async_fifo_netlist.v`. The cell statistics are at the end of `synth.log`.
 
-### Step 3 (optional): Gate level simulation
-
-Re-run the same testbench on the synthesized netlist using the zero delay cell models.
-
-```bash
-cd ../tb
-iverilog -g2012 -o sim_gls.vvp \
-    ../synthesis/sky130_models.v ../synthesis/async_fifo_netlist.v \
-    tb_async_fifo.sv
-vvp sim_gls.vvp +QUICK
-```
-
-### Step 4: Pre layout static timing analysis (OpenSTA)
+### Step 3: Pre layout static timing analysis (OpenSTA)
 
 ```bash
 cd ../sta
@@ -211,7 +199,7 @@ sta -no_splash -exit sta_prelayout.tcl | tee sta_prelayout.rpt
 
 This checks the synthesized netlist against `async_fifo.sdc` with ideal clocks.
 
-### Step 5: Physical design (OpenROAD)
+### Step 4: Physical design (OpenROAD)
 
 ```bash
 cd ../pd
@@ -232,7 +220,7 @@ The script runs the whole back end in one go:
 
 Outputs: `pd/results/` (`async_fifo.def`, `async_fifo.odb`, `async_fifo_pnr.v`, `async_fifo_pnr.sdc`) and `pd/reports/` (post place, post CTS and final timing, and power).
 
-### Step 6: Export GDSII (KLayout)
+### Step 5: Export GDSII (KLayout)
 
 ```bash
 python3 def2gds.py        # or: klayout -zz -r def2gds.py
@@ -240,7 +228,7 @@ python3 def2gds.py        # or: klayout -zz -r def2gds.py
 
 This reads the routed DEF, merges the real standard cell layouts from the sky130 GDS, and writes `pd/results/async_fifo.gds`.
 
-### Step 7: View the layout
+### Step 6: View the layout
 
 ```bash
 klayout results/async_fifo.gds
@@ -263,7 +251,6 @@ openroad -gui
 | Detailed route DRC violations | 0 |
 | Design area | 49,579 µm² at 46% utilization |
 | Total power (tt, 25 C, 1.8 V) | 15.9 mW (default activity) |
-
 
 ### Final layout
 
